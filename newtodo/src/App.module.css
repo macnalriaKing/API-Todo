@@ -1,0 +1,8 @@
+.spilt {
+  display: flex;
+  justify-content: flex-start;
+  align-items: normal;
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}

@@ -1,0 +1,61 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 14px;
+  border: 1px solid #e5e9e6;
+  background: #fff;
+  padding: 18px;
+  gap: 18px;
+  position: relative;
+  width: 100%;
+}
+
+.splitObj {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.title {
+  color: #1c2837;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 700;
+}
+.bntCard {
+  position: absolute;
+  top: 18px;
+  right: 12px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  outline: none;
+}
+.bntTex {
+  color: #8a9690;
+  font-size: 18px;
+  font-weight: 400;
+}
+.state {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border-radius: 7px;
+  background: #fff0df;
+  width: 70px;
+  height: 27px;
+  padding-left: 11px;
+}
+.stateTex {
+  color: #9b5a17;
+  font-family: Inter;
+  font-size: 12px;
+  font-weight: 700;
+}
+.deadLine {
+  color: #7c8983;
+  font-family: Inter;
+  font-size: 12px;
+  font-weight: 400;
+}

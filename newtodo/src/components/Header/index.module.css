@@ -1,0 +1,50 @@
+.headerMainTex {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+.headerTopTex {
+  color: #6d8c7b;
+  font-family: Inter;
+  font-size: 11px;
+  font-weight: 700;
+}
+.headerBodyTex {
+  color: #1c2837;
+  font-family: Inter;
+  font-size: 32px;
+  font-weight: 700;
+}
+.headerFootTex {
+  color: #7c8983;
+  font-family: Inter;
+  font-size: 15px;
+  font-weight: 400;
+}
+.splitTex {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.popTex {
+  color: #fff;
+  font-family: Inter;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.bntPopUp {
+  border: none;
+  outline: none;
+  border-radius: 11px;
+  background: #327d5b;
+  padding: 13px 62px 15px 26px;
+  align-self: center;
+}
+.bntTex {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  outline: none;
+  border: none;
+}

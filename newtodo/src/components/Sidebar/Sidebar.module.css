@@ -1,0 +1,90 @@
+.sidebar {
+  background-color: #203b32;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 224px;
+  height: auto;
+  padding: 30px 28px 88px 28px;
+
+  .header {
+    width: 100%;
+  }
+}
+.mainLogo {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+.logo {
+  color: #b7e9c9;
+  font-family: Inter;
+  font-size: 24px;
+  font-weight: 700;
+}
+.mainName {
+  color: #fff;
+  font-family: Inter;
+  font-size: 21px;
+  font-weight: 700;
+}
+.subText {
+  color: #91b0a2;
+  font-family: Inter;
+  font-size: 11px;
+  font-weight: 700;
+}
+.mainPlan {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 57px;
+  width: 100%;
+  height: 100%;
+  gap: 33px;
+}
+.todoTool {
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+.todoTool:hover {
+  display: flex;
+  justify-content: flex;
+  align-items: center;
+  border-radius: 10px;
+  background: #36584b;
+  width: 100%;
+  /* height: 44px; */
+}
+.active {
+  display: flex;
+  justify-content: flex;
+  align-items: center;
+  border-radius: 10px;
+  background: #36584b;
+  width: 100%;
+  height: 44px;
+}
+h2 {
+  color: #bed2c8;
+  font-family: Inter;
+  font-size: 15px;
+  font-weight: 400;
+}
+.footText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6px;
+  p {
+    color: #aac8b8;
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 400;
+  }
+}

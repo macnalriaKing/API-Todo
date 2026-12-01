@@ -1,0 +1,62 @@
+.popUpMainTex {
+  color: #1c2837;
+  font-family: Inter;
+  font-size: 25px;
+  font-weight: 700;
+}
+.popUpSubTex {
+  color: #7c8983;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 400;
+}
+.inputList {
+  p {
+    color: #1c2837;
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 700;
+  }
+}
+.popHeadTex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 13px;
+}
+.inputBlank {
+  width: 100%;
+  border: none;
+  outline: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 11px;
+}
+.blankSplit {
+  width: 100%;
+  border: none;
+  outline: none;
+  margin-top: 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+}
+label {
+  color: #1c2837;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 700;
+}
+.inputWindow {
+  padding: 17px 0 18px 16px;
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 9px;
+  background: #f6f8f5;
+}

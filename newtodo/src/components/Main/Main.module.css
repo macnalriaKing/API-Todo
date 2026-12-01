@@ -1,0 +1,36 @@
+.main {
+  background: #f6f8f5;
+  padding: 36px 42px 42px 42px;
+  width: 100%;
+}
+
+.subMainTitle {
+  color: #1c2837;
+  font-family: Inter;
+  font-size: 21px;
+  font-weight: 700;
+  margin-top: 45px;
+}
+.filter {
+  margin-top: 39px;
+  padding: 11px 129px 13px 18px;
+  border-radius: 10px;
+  background: #fff;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  color: #53685c;
+  font-family: Inter;
+  font-size: 13px;
+  font-weight: 400;
+}
+.filterBox {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+.subTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

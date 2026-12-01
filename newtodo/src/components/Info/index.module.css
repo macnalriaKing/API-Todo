@@ -1,0 +1,31 @@
+.info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 16px;
+}
+.infoScreen {
+  margin-top: 49px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  border-radius: 14px;
+  background: #fff;
+  padding: 20px 0 19px 22px;
+  gap: 11px;
+  h1 {
+    color: #7c8983;
+    font-family: Inter;
+    font-size: 13px;
+    font-weight: 400;
+  }
+  h2 {
+    color: #1c2837;
+    font-family: Inter;
+    font-size: 25px;
+    font-weight: 700;
+  }
+}
