@@ -1,0 +1,132 @@
+.menu {
+  background: #16382e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 19px 80px 20px 64px;
+  h1 {
+    color: #fff;
+    font-family: Inter;
+    font-size: 27px;
+    font-weight: 700;
+  }
+  p {
+    color: #fff;
+    font-family: Inter;
+    font-size: 15px;
+    font-weight: 400;
+  }
+}
+.Reservation {
+  border: none;
+  outline: none;
+  background: none;
+}
+.mainText {
+  color: #19382e;
+  font-family: Inter;
+  font-size: 48px;
+  font-weight: 700;
+}
+.subText {
+  margin-top: 13px;
+  color: #19382e;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 400;
+}
+.totalPage {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 34px 64px 0 64px;
+  background-color: #f5f6f1;
+}
+.inBnt {
+  background: none;
+  border: none;
+  outline: none;
+  color: #08694f;
+  font-family: Inter;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: 22px;
+}
+.roomCheck {
+  display: inline-flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: white;
+  padding: 16px 22px 16px 14px;
+  border-radius: 5px;
+  width: 100%;
+  gap: 16px;
+  position: relative;
+}
+.lineSplit {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.Icon {
+  height: 62px;
+  width: 62px;
+}
+.roomName {
+  color: #19382e;
+  font-family: Inter;
+  font-size: 22px;
+  font-weight: 700;
+}
+.roomInfo {
+  color: #19382e;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 400;
+}
+.info {
+  color: #19382e;
+  font-family: Inter;
+  font-size: 23px;
+  font-weight: 400;
+}
+.infoTime {
+  color: #19382e;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 400;
+}
+.infoSplit {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+.information {
+  background-color: #deebdb;
+  border-radius: 5px;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 28px;
+  width: fit-content;
+  padding: 19px 91px 52px 24px;
+}
+.bntInfo {
+  display: flex;
+
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 52px;
+  margin-top: 40px;
+  @media (max-width: 390px) {
+    flex-direction: column;
+    min-width: 360px;
+  }
+}
+.roomBnt {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 18px;
+}
